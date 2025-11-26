@@ -87,7 +87,6 @@ Currently pursuing MCA @ Silver Oak University.
 - Repositories: https://github.com/khushipatel82?tab=repositories  
 - Contributions & activity: https://github.com/khushipatel82
 
-(Images removed from the stats area — links above provide direct access to your GitHub pages and contribution graph.)
 
 ---
 
